@@ -14,7 +14,7 @@
     {
       "binding": "DB",
       "database_name": "ticon-db",
-      "database_id": "00000000-0000-0000-0000-000000000000",
+      "database_id": "29b3029c-e7de-474b-9605-2c52ea34ee71",
       "migrations_dir": "migrations"
     }
   ],
@@ -36,6 +36,6 @@
     "crons": ["0 3 * * *"]
   },
   "vars": {
-    "APP_ORIGIN": "http://localhost:5173"
+    "APP_ORIGIN": "https://ticon-web.pages.dev"
   }
 }

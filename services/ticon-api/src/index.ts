@@ -44,6 +44,7 @@ app.use(
       if (!origin) return c.env.APP_ORIGIN;
       if (
         origin === c.env.APP_ORIGIN ||
+        origin.endsWith(".ticon-web.pages.dev") ||
         origin.startsWith("http://localhost:") ||
         origin.startsWith("http://127.0.0.1:") ||
         origin.startsWith("tauri://") ||
